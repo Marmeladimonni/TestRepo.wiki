@@ -1,1 +1,0 @@
-#Lopputyön sähköisen arvioinnin vaatimusmäärittely
