@@ -31,7 +31,8 @@
 
 
 ## Asiakastarina
-
+Ossi opiskelee insinööriksi ja on aloittelemassa opinnäytetyötä.
+Hän 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
