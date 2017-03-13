@@ -26,19 +26,16 @@ Ossi opiskelee insinööriksi ja on aloittelemassa opinnäytetyötä. Hän valit
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-* 
-* 
-
-
-
-* 
-
-
+* Opettaja
+* Opiskelija
+* Koulutusvastaava
+* Vertaisarvioija
+* Arviointilautakunta
 
 
 
 ## Sidosryhmäkuva (Stakeholder map)
-
+![](https://github.com/Marmeladimonni/TestRepo/blob/master/Stakeholders.xml)
 
 ## Asiakaspolku (Customer Journey)
 ![Customer Journey](https://raw.githubusercontent.com/Marmeladimonni/TestRepo/master/Customer%20Journey.PNG)
