@@ -41,7 +41,7 @@ Hän
 
 
 ## Asiakaspolku (Customer Journey)
-
+![Customer Journey](https://raw.githubusercontent.com/Marmeladimonni/TestRepo/master/Customer%20Journey.PNG)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
