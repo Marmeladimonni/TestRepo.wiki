@@ -3,4 +3,4 @@
 
 
 
-[Takaisin vaatimusmäärittelyyn](vaatimusmäärittely)
+[Takaisin vaatimusmäärittelyyn](vaatimusmaarittely)
