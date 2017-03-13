@@ -3,37 +3,38 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
+* [Asiakastarina](Asiakastarina)
+* [Sidosryhmät ja profiilikuvaukset](SidosProfiili)
+* [Sidosryhmäkuva](SidosKuva)
+* [Asiakaspolku](Asiakaspolku)
+* [Yleinen käyttötapaus](Käyttötapaus)
 * [Vaatimukset](Vaatimukset)
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Palvelu MockUp](MockUp)
+* [Tärkeimmät ominaisuudet](Ominaisuudet)
+* [Julkaisun suunnitelma](JulkSuun)
+* [Palvelun/ohjelmiston arkkitehtuuri](Arkkitehtuuri)
+* [Testaus ja laadunvarmistus](Testaus)
+* [Lähteet](Lähteet)
 
 ## Johdatus
 
-
-
 ### Palvelukuvaus
-
-
-### Vaatimusmäärittelytyön tilaaja
-
-
-### Vaatimusmäärittelyn toimittaja
-
+Palvelun tarkoituksena on helpottaa ja yksinkertaistaa opinnäytetyön teko- ja arviointiprosessia. Tämä saavutetaan siirtämällä suurin osa vaiheista (kuten arviointi) digitaaliseksi.
 
 ## Asiakastarina
-Ossi opiskelee insinööriksi ja on aloittelemassa opinnäytetyötä.
-Hän 
+Ossi opiskelee insinööriksi ja on aloittelemassa opinnäytetyötä. Hän valitsee aiheen, jonka sitten ilmoittaa sen koulutusvastaavalle. Koulutusvastaava hyväksyy aiheen ja määrää kaksi ohjaavaa opettajaa. Ossi tekee työtään valmiiksi opettajien ohjauksessa.
+
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+* 
+* 
+
+
+
+* 
+
+
+
 
 
 ## Sidosryhmäkuva (Stakeholder map)
