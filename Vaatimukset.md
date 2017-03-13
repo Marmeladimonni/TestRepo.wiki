@@ -1,2 +1,2 @@
-Yleiset toiminnalliset vaatimukset
-Yleiset ei-toiminnalliset vaatimukset
+*Yleiset toiminnalliset vaatimukset
+*Yleiset ei-toiminnalliset vaatimukset
